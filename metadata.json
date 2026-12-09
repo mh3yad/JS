@@ -1,0 +1,6 @@
+{
+  "name": "لوغاريتم — دوال النصوص في JavaScript",
+  "description": "درس تفاعلي وكويز بالعامية المصرية لشرح خصائص ودوال النصوص في JavaScript (length, toUpperCase, toLowerCase, trim, includes, slice).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
